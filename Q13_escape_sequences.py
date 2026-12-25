@@ -1,0 +1,5 @@
+print("Student Details")
+print("Name:\tAlex")
+print("Course:\tBSc CS")
+print("Folder:\tC:\\Python\\Files")
+print("Subject:\nPython")

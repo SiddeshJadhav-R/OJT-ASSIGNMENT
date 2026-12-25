@@ -1,0 +1,1 @@
+print("Name: Siddhesh\nCourse: BSc Computer Science\nCollege: Smt. K. G. Mittal College")
